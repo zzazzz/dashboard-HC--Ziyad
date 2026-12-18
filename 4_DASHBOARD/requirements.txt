@@ -1,0 +1,10 @@
+ipykernel
+jupyter
+matplotlib
+nbconvert
+numpy
+openpyxl
+pandas>=2.0
+plotly>=5.20
+statsmodels
+streamlit>=1.40
